@@ -1,4 +1,8 @@
-![JKI JSON](https://github.com/JKISoftware/JKI-JSON-Serialization/raw/master/img/json.png)
+[![Image](https://www.vipm.io/package/jki_lib_json_serialization/badge.svg?metric=installs)](https://www.vipm.io/package/jki_lib_json_serialization/) [![Image](https://www.vipm.io/package/jki_lib_json_serialization/badge.svg?metric=stars)](https://www.vipm.io/package/jki_lib_json_serialization/)
+
+*Do you have JKI JSON questions, ideas, or challenges you'd like discuss? Join the conversation happening in the [JKI JSON Community Discussion Forums](https://forums.jki.net/forum/67-jki-json/).*
+
+![JKI JSON](img/json.png)
 # JKI JSON
 
 JKI JSON is a library for flattening LabVIEW data to JSON strings and for unflattening JSON strings back to LabVIEW data.
@@ -11,7 +15,7 @@ of a fixed length JSON array into a LabVIEW cluster.
 
 You can download and install JKI JSON with VI Package Manager.
 
-[Get JKI JSON Serialization](http://vipm.jki.net/#!/package/jki_lib_json_serialization)
+[Get JKI JSON Serialization](https://www.vipm.io/package/jki_lib_json_serialization/)
 
 ## Usage
 JKI JSON is a LabVIEW toolkit providing a library of VIs for flattening LabVIEW data type
@@ -22,18 +26,18 @@ To use unit JKI JSON, you need to drop the corresponding JKI JSON toolkit
 VIs to the block diagrams. The JKI JSON toolkit VIs are located under the JKI Tools functions
 palette menu.
 
-![Functions palette](https://github.com/JKISoftware/JKI-JSON-Serialization/raw/master/img/JSON-Palette.png "Functions palette")
+![Functions palette](img/JSON-Palette.png "Functions palette")
 
 ### Basic Workflow
 The toolkit provides a VI for flattening LabVIEW data to JSON strings and another VI for unflattening
 JSON strings back to LabVIEW data. The basic workflow is presented in the image below.
 
-![Basic workflow](https://github.com/JKISoftware/JKI-JSON-Serialization/raw/master/img/Flatten-Unflatten-JSON-String.png "Basic workflow")
+![Basic workflow](img/Flatten-Unflatten-JSON-String.png "Basic workflow")
 
 ### Flatten to JSON String
 Flatten to JSON String VI is used to flatten a LabVIEW data to a JSON string.
 
-![Flatten to JSON String](https://github.com/JKISoftware/JKI-JSON-Serialization/raw/master/img/Flatten-To-JSON-String.png "Flatten to JSON String")
+![Flatten to JSON String](img/Flatten-To-JSON-String.png "Flatten to JSON String")
 
 The VI provides multiple arguments for defining how to flatten the LabVIEW data to JSON string.
 
@@ -50,7 +54,7 @@ The VI provides multiple arguments for defining how to flatten the LabVIEW data 
 ### Unflatten from JSON String
 Unflatten from JSON String VI is used to unflatten JSON string to LabVIEW data.
 
-![Unflatten from JSON String](https://github.com/JKISoftware/JKI-JSON-Serialization/raw/master/img/Unflatten-From-JSON-String.png "Unflatten from JSON String")
+![Unflatten from JSON String](img/Unflatten-From-JSON-String.png "Unflatten from JSON String")
 
 The VI provides few arguments for defining how to flatten the LabVIEW data to JSON string.
 
@@ -78,7 +82,7 @@ _Clusters_: JSON clusters and arrays can be unflattened to LabVIEW clusters.
 4. Push to the branch: `git push origin my-new-feature`
 5. Submit a pull request
 
-To contribute to JKI JSON, you will need 32-bit LabVIEW 2013 f2 professional development environment.
+To contribute to JKI JSON, you will need LabVIEW 2020 development environment (or LabVIEW 2024+ which can preserve the LV2020 Save Version)
 
 ## Credits
 

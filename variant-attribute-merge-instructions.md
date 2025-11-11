@@ -9,13 +9,15 @@ Labview is difficult to merge, and git doesn't help. Here are the steps needed t
 
 3) make a new branch for the merge with `git checkout -b variant-attributes-1.1.5` etc.
 
-4) git checkout --theirs for all conflicted files.
+4) `git checkout --theirs` for all conflicted files.
 
 5) Ensure the follow files are still in the repo:
    * `src/Library/Variant Constant (empty object).vi`
    * `src/Deserializer/JSON Deserializer/Unflatten From String to Variant with Attributes.vi`
 
-6) Add `src/Deserializer/JSON Deserializer/Unflatten From String to Variant with Attributes.vi` to JSON Deserializer.lvclass
+6) Add `src/Deserializer/JSON Deserializer/Unflatten From String to Variant with Attributes.vi`
+   * Use add file... in the project view
+   * Save the class.
 
 7) Fix `src/Serializer/JSON Serializer/Flatten To String.vi`:
    * `git checkout --ours src/Serializer/JSON Serializer/Flatten To String.vi`
@@ -37,6 +39,13 @@ Labview is difficult to merge, and git doesn't help. Here are the steps needed t
    * (Don't copy the whole VI, you'll just get labview project conflict problems.)
    * `git add "src/Library/Unflatten From JSON String.vi"`
 
-9) Commit everything
+9) Add
+   * `test/Test Serialize Variant Attributes.vi` to the LVProj at Tests/Serialization
+   * `test/Test Deserialize Variant Attributes.vi` to the LVProj at Tests/Deserialization
+   * Save the project
+
+10) Run the tests
+
+11) Commit the changes
 
 
